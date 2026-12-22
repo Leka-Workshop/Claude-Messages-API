@@ -1,0 +1,13 @@
+{
+  "name": "claude-chat-app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "chat-bot/claude.ts",
+  "keywords": [],
+  "author": "Mirza Leka",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.12.0"
+  }
+}
